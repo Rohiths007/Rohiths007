@@ -1,14 +1,14 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f4037,50:2b5876,100:4e4376&height=210&section=header&text=Rohith&fontSize=48&fontColor=00ffab&fontAlignY=38&desc=Aspiring%20Data%20Scientist%20%7C%20ML%20Enthusiast%20%7C%20CSE%20Student&descAlignY=60&descColor=ffffff&animation=fadeIn" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1E3A8A,70:2563EB,100:06B6D4&height=210&section=header&text=Rohith&fontSize=48&fontColor=E0F7FF&fontAlignY=38&desc=Aspiring%20Data%20Scientist%20%7C%20ML%20Enthusiast%20%7C%20CSE%20Student&descAlignY=60&descColor=93C5FD&animation=fadeIn" />
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=700&color=00FFAB&center=true&vCenter=true&width=650&lines=Hello+World!+I'm+Rohith+%F0%9F%91%8B;Data+Science+%26+ML+Enthusiast+%F0%9F%93%8A;BE+Computer+Science+Engineering+%7C+CGPA%3A+8;Building+End-to-End+ML+Projects+%F0%9F%9A%80;Continuous+Learner+in+Data+Science+%26+ML+%F0%9F%A7%A0)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=700&color=06B6D4&center=true&vCenter=true&width=650&lines=Hello+World!+I'm+Rohith+%F0%9F%91%8B;Data+Science+%26+ML+Enthusiast+%F0%9F%93%8A;BE+Computer+Science+Engineering+%7C+CGPA%3A+8;Building+End-to-End+ML+Projects+%F0%9F%9A%80;Continuous+Learner+in+Data+Science+%26+ML+%F0%9F%A7%A0)](https://git.io/typing-svg)
 
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Rohiths007&label=Profile%20Views&color=00ffab&style=for-the-badge)](https://github.com/Rohiths007)
-[![GitHub Followers](https://img.shields.io/github/followers/Rohiths007?label=Followers&style=for-the-badge&color=ff6b6b&logo=github)](https://github.com/Rohiths007?tab=followers)
-[![Open to Opportunities](https://img.shields.io/badge/Open%20To-Internships%20%26%20Collaboration-00ffab?style=for-the-badge&logo=handshake&logoColor=white)](https://github.com/Rohiths007)
+[![Profile Views](https://komarev.com/ghpvc/?username=Rohiths007&label=Profile%20Views&color=2563EB&style=for-the-badge)](https://github.com/Rohiths007)
+[![GitHub Followers](https://img.shields.io/github/followers/Rohiths007?label=Followers&style=for-the-badge&color=06B6D4&logo=github)](https://github.com/Rohiths007?tab=followers)
+[![Open to Opportunities](https://img.shields.io/badge/Open%20To-Internships%20%26%20Collaboration-2563EB?style=for-the-badge&logo=handshake&logoColor=white)](https://github.com/Rohiths007)
 
 </div>
 
