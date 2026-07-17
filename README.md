@@ -1,165 +1,250 @@
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,35:1E3A8A,70:2563EB,100:06B6D4&height=210&section=header&text=Rohith&fontSize=48&fontColor=E0F7FF&fontAlignY=38&desc=Aspiring%20Data%20Scientist%20%7C%20ML%20Enthusiast%20%7C%20CSE%20Student&descAlignY=60&descColor=93C5FD&animation=fadeIn" />
+
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=700&color=06B6D4&center=true&vCenter=true&width=650&lines=Hello+World!+I'm+Rohith+%F0%9F%91%8B;Data+Science+%26+ML+Enthusiast+%F0%9F%93%8A;BE+Computer+Science+Engineering+%7C+CGPA%3A+8;Building+End-to-End+ML+Projects+%F0%9F%9A%80;Continuous+Learner+in+Data+Science+%26+ML+%F0%9F%A7%A0)](https://git.io/typing-svg)
+<!-- ══════════════════ HERO / ANIMATED BANNER ══════════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,35:1E3A8A,70:6D28D9,100:00F0FF&height=280&section=header&text=ROHITH%20S&fontSize=64&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=Data%20Scientist%20%7C%20Machine%20Learning%20Engineer&descAlignY=56&descSize=19&stroke=00F0FF&strokeWidth=1" alt="Hero Banner"/>
 
 <br/>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=Rohiths007&label=Profile%20Views&color=2563EB&style=for-the-badge)](https://github.com/Rohiths007)
-[![GitHub Followers](https://img.shields.io/github/followers/Rohiths007?label=Followers&style=for-the-badge&color=06B6D4&logo=github)](https://github.com/Rohiths007?tab=followers)
-[![Open to Opportunities](https://img.shields.io/badge/Open%20To-Internships%20%26%20Collaboration-2563EB?style=for-the-badge&logo=handshake&logoColor=white)](https://github.com/Rohiths007)
+<a href="https://github.com/ROHITHS007">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=25&duration=2800&pause=1000&color=00F0FF&center=true&vCenter=true&width=750&height=50&lines=Turning+Data+into+Intelligent+Decisions.;Building+Production-Grade+ML+Systems.;Python+%7C+Machine+Learning+%7C+Statistics;Always+Learning.+Always+Shipping." alt="Typing SVG" />
+</a>
 
-</div>
+<br/><br/>
 
----
-
-<div align="center">
-
-## 👨‍💻 About Me
-
-</div>
-
-```python
-class Rohith:
-    def __init__(self):
-        self.name = "Rohith"
-        self.degree = "BE - Computer Science Engineering"
-        self.cgpa = 8.0
-        self.role = "Aspiring Data Scientist / ML Engineer"
-
-        self.skills = ["Python", "Statistics", "Machine Learning"]
-
-        self.tools = [
-            "Git", "GitHub", "Jupyter Notebook",
-            "VS Code", "Google Colab"
-        ]
-
-        self.currently_building = [
-            "House Price Prediction - ML Regression Model"
-        ]
-
-        self.achievements = [
-            "Solved real-world data analysis problems",
-            "Built end-to-end ML projects",
-            "Continuous learner in Data Science & ML"
-        ]
-
-    def fun_fact(self):
-        print("📊 I find patterns in data before I find them in life")
-        print("🧠 Learning something new in ML every single day")
-        print("💡 Idea -> Analyze -> Model -> Deploy")
-
-
-me = Rohith()
-me.fun_fact()
-```
-
----
-
-<div align="center">
-
-## ⚔️ Core Focus: Data Science & Machine Learning
-
-> *"Data doesn't lie - you just have to know how to ask it the right questions."*
-
-### 🧠 Skills
-
-![Python](https://img.shields.io/badge/Python-Expert-00ffab?style=for-the-badge&logo=python&logoColor=white)
-![Statistics](https://img.shields.io/badge/Statistics-Strong-00ffab?style=for-the-badge&logo=numpy&logoColor=white)
-![Machine Learning](https://img.shields.io/badge/Machine%20Learning-Learning-ff6b6b?style=for-the-badge&logo=scikitlearn&logoColor=white)
+<img src="https://img.shields.io/badge/STATUS-OPEN%20TO%20OPPORTUNITIES-0D1117?style=for-the-badge&labelColor=0D1117&color=6D28D9&logoColor=00F0FF"/>
 
 <br/>
 
-### 🔥 LeetCode Progress
-
-[![LeetCode Stats](https://leetcard.jacoblin.cool/Rohiths007?theme=dark&font=Fira%20Code&ext=heatmap)](https://leetcode.com/Rohiths007)
+<img src="https://komarev.com/ghpvc/?username=ROHITHS007&label=PROFILE%20VIEWS&color=6D28D9&style=for-the-badge&labelColor=0D1117" alt="Profile Views"/>
+<img src="https://img.shields.io/github/followers/ROHITHS007?label=FOLLOWERS&style=for-the-badge&color=00F0FF&labelColor=0D1117&logo=github&logoColor=00F0FF" alt="Followers"/>
 
 </div>
 
----
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" alt="divider"/>
 
-<div align="center">
+<!-- ══════════════════ ABOUT ME — GLASS CARD ══════════════════ -->
 
-## 🚀 Featured Project
+<table width="100%" style="border:1px solid #6D28D9;">
+<tr>
+<td>
+
+### <img src="https://img.shields.io/badge/-◆-0D1117?style=flat&color=00F0FF" height="20"/>&nbsp; ABOUT ME
 
 ```
-╔══════════════════════════════════════╗
-║  🏠  H O U S E   P R I C E           ║
-║       P R E D I C T I O N            ║
-╠══════════════════════════════════════╣
-║                                      ║
-║  📌 Purpose:                         ║
-║  Built an ML model to predict         ║
-║  house prices based on features       ║
-║                                      ║
-║  🛠️  Tech Stack:                     ║
-║  Python · Pandas · NumPy              ║
-║  Scikit-learn · Matplotlib            ║
-║  Seaborn · Statistics                 ║
-║                                      ║
-║  ✨ Highlights:                      ║
-║  → End-to-end ML pipeline             ║
-║  → Data cleaning & EDA                ║
-║  → Feature engineering                ║
-║  → Model evaluation & visualization   ║
-║                                      ║
-╠══════════════════════════════════════╣
-║  STATUS: ✅ COMPLETED                 ║
-╚══════════════════════════════════════╝
+> whoami
+
+Rohith S — Data Science & Machine Learning Student
+Bachelor of Engineering, Computer Science & Engineering  |  CGPA: 8.0+
+
+Focused on transforming raw data into actionable intelligence through
+statistically sound machine learning. Comfortable across the full
+lifecycle — data cleaning, exploratory analysis, feature engineering,
+model building, and rigorous evaluation — using Python as the core
+toolkit. Driven by curiosity, precision, and a long-term goal of
+becoming a professional Data Scientist.
+
+interests  : [Data Science, Machine Learning, Data Analysis,
+              Python Development, Problem Solving, Continuous Learning]
 ```
 
-</div>
+</td>
+</tr>
+</table>
 
----
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" alt="divider"/>
 
-<div align="center">
-
-## 🛠️ Tech Stack & Skills
-
-**💻 Languages**
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-
-**📊 Data Science / ML Libraries**
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit-Learn](https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white)
-![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0?style=for-the-badge&logo=python&logoColor=white)
-
-**🔧 Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=white)
-
-</div>
-
----
+<!-- ══════════════════ TECH STACK — GLOWING CARDS ══════════════════ -->
 
 <div align="center">
 
-## 📊 GitHub Stats
+## <img src="https://img.shields.io/badge/-◆-0D1117?style=flat&color=00F0FF" height="18"/>&nbsp; TECH STACK
+
+</div>
+
+<table width="100%">
+<tr>
+<td align="center" width="25%" valign="top">
+
+<img src="https://img.shields.io/badge/PROGRAMMING-0D1117?style=for-the-badge&labelColor=1E3A8A&color=0D1117"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Python-0D1117?style=flat-square&logo=python&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/SQL-0D1117?style=flat-square&logo=postgresql&logoColor=00F0FF&labelColor=0D1117"/>
+
+</td>
+<td align="center" width="25%" valign="top">
+
+<img src="https://img.shields.io/badge/LIBRARIES-0D1117?style=for-the-badge&labelColor=1E3A8A&color=0D1117"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/NumPy-0D1117?style=flat-square&logo=numpy&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/Pandas-0D1117?style=flat-square&logo=pandas&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/Matplotlib-0D1117?style=flat-square&logo=plotly&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/Seaborn-0D1117?style=flat-square&logo=chartdotjs&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/Scikit--learn-0D1117?style=flat-square&logo=scikitlearn&logoColor=00F0FF&labelColor=0D1117"/>
+
+</td>
+<td align="center" width="25%" valign="top">
+
+<img src="https://img.shields.io/badge/MACHINE%20LEARNING-0D1117?style=for-the-badge&labelColor=6D28D9&color=0D1117"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Linear%20Regression-0D1117?style=flat-square&logo=googleanalytics&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/Logistic%20Regression-0D1117?style=flat-square&logo=googleanalytics&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/EDA-0D1117?style=flat-square&logo=lookerstudio&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/Feature%20Engineering-0D1117?style=flat-square&logo=codefactor&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/Model%20Evaluation-0D1117?style=flat-square&logo=checkmarx&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/Statistics-0D1117?style=flat-square&logo=googlesheets&logoColor=00F0FF&labelColor=0D1117"/>
+
+</td>
+<td align="center" width="25%" valign="top">
+
+<img src="https://img.shields.io/badge/TOOLS-0D1117?style=for-the-badge&labelColor=6D28D9&color=0D1117"/>
+
+<br/>
+
+<img src="https://img.shields.io/badge/Git-0D1117?style=flat-square&logo=git&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/GitHub-0D1117?style=flat-square&logo=github&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/VS%20Code-0D1117?style=flat-square&logo=visualstudiocode&logoColor=00F0FF&labelColor=0D1117"/><br/>
+<img src="https://img.shields.io/badge/Jupyter%20Notebook-0D1117?style=flat-square&logo=jupyter&logoColor=00F0FF&labelColor=0D1117"/>
+
+</td>
+</tr>
+</table>
+
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" alt="divider"/>
+
+<!-- ══════════════════ PROJECTS — PREMIUM CARDS ══════════════════ -->
+
+<div align="center">
+
+## <img src="https://img.shields.io/badge/-◆-0D1117?style=flat&color=00F0FF" height="18"/>&nbsp; FEATURED PROJECTS
+
+</div>
+
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+
+<div style="border:1px solid #00F0FF;">
+
+<img src="https://img.shields.io/badge/REGRESSION%20PIPELINE-0D1117?style=for-the-badge&labelColor=1E3A8A&color=0D1117"/>
+
+### 🏡&nbsp; House Price Prediction
+
+Built a complete **regression pipeline** — preprocessing, feature engineering, regression-assumption testing, model evaluation, and final price prediction — using Linear Regression as the core estimator.
+
+`Python` `Pandas` `Scikit-learn` `Linear Regression`
+
+<!-- REPLACE: Update with your actual House Price Prediction repository URL -->
+<a href="https://github.com/ROHITHS007/house-price-prediction">
+  <img src="https://img.shields.io/badge/View%20Repository-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0D1117"/>
+</a>
+
+</div>
+
+</td>
+<td width="50%" valign="top">
+
+<div style="border:1px solid #6D28D9;">
+
+<img src="https://img.shields.io/badge/CLASSIFICATION%20PIPELINE-0D1117?style=for-the-badge&labelColor=6D28D9&color=0D1117"/>
+
+### 📊&nbsp; Customer Churn Prediction
+
+Built a **Logistic Regression** classification model with full preprocessing, categorical encoding, feature scaling, and evaluation across standard classification performance metrics.
+
+`Python` `Scikit-learn` `Logistic Regression` `Feature Scaling`
+
+<!-- REPLACE: Update with your actual Customer Churn Prediction repository URL -->
+<a href="https://github.com/ROHITHS007/customer-churn-prediction">
+  <img src="https://img.shields.io/badge/View%20Repository-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0D1117"/>
+</a>
+
+</div>
+
+</td>
+</tr>
+</table>
+
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" alt="divider"/>
+
+<!-- ══════════════════ LEETCODE DASHBOARD ══════════════════ -->
+
+<div align="center">
+
+## <img src="https://img.shields.io/badge/-◆-0D1117?style=flat&color=00F0FF" height="18"/>&nbsp; LEETCODE DASHBOARD
+
+<a href="https://leetcode.com/ROHITHS007">
+  <img src="https://img.shields.io/badge/LeetCode-ROHITHS007-0D1117?style=for-the-badge&logo=leetcode&logoColor=00F0FF&labelColor=0D1117"/>
+</a>
+
+<br/><br/>
+
+<img src="https://leetcard.jacoblin.cool/ROHITHS007?theme=nord_dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats"/>
+
+<br/>
+
+<img src="https://leetcard.jacoblin.cool/ROHITHS007?theme=nord_dark&font=JetBrains%20Mono&extension=activity" alt="LeetCode Progress"/>
+
+</div>
+
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" alt="divider"/>
+
+<!-- ══════════════════ GITHUB ANALYTICS DASHBOARD ══════════════════ -->
+
+<div align="center">
+
+## <img src="https://img.shields.io/badge/-◆-0D1117?style=flat&color=00F0FF" height="18"/>&nbsp; GITHUB ANALYTICS
+
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=ROHITHS007&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00F0FF&icon_color=6D28D9&text_color=FFFFFF&ring_color=6D28D9"/>
+<img height="165" src="https://github-readme-streak-stats.herokuapp.com/?user=ROHITHS007&theme=highcontrast&hide_border=true&background=0D1117&ring=00F0FF&fire=6D28D9&currStreakLabel=00F0FF"/>
+
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ROHITHS007&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=00F0FF&text_color=FFFFFF"/>
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=ROHITHS007&theme=react-dark&hide_border=true&bg_color=0D1117&color=00F0FF&line=6D28D9&point=FFFFFF&area=true&area_color=6D28D9" alt="Activity Graph"/>
+
+</div>
+
+<details>
+<summary><b>&nbsp;Contribution Calendar</b></summary>
+<br/>
+<div align="center">
+<img src="https://ghchart.rshah.org/6D28D9/ROHITHS007" alt="Contribution Graph"/>
+</div>
+</details>
+
+<div align="center">
+<br/>
+
+### Trophy Case
+
+<img src="https://github-profile-trophy.vercel.app/?username=ROHITHS007&theme=nord&no-frame=true&row=1&column=7&margin-w=8" alt="GitHub Trophies"/>
+
+</div>
+
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" alt="divider"/>
+
+<!-- ══════════════════ ACADEMIC ══════════════════ -->
+
+<div align="center">
+
+## <img src="https://img.shields.io/badge/-◆-0D1117?style=flat&color=00F0FF" height="18"/>&nbsp; ACADEMIC BACKGROUND
 
 <table>
 <tr>
-<td width="33%">
+<td align="center">
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Rohiths007&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&include_all_commits=true&rank_icon=github)](https://github.com/Rohiths007)
-
-</td>
-<td width="33%">
-
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Rohiths007&theme=tokyonight&hide_border=true&fire=ff6b6b&ring=00ffab&currStreakLabel=00ffab)](https://github.com/Rohiths007)
-
-</td>
-<td width="33%">
-
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Rohiths007&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)](https://github.com/Rohiths007)
+🎓&nbsp;**Bachelor of Engineering — Computer Science & Engineering**
+<br/>
+<img src="https://img.shields.io/badge/CGPA-8.0%2B-0D1117?style=for-the-badge&labelColor=1E3A8A&color=00F0FF"/>
 
 </td>
 </tr>
@@ -167,64 +252,65 @@ me.fun_fact()
 
 </div>
 
----
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" alt="divider"/>
+
+<!-- ══════════════════ CURRENTLY LEARNING ══════════════════ -->
 
 <div align="center">
 
-## 📈 Contribution Graph
+## <img src="https://img.shields.io/badge/-◆-0D1117?style=flat&color=00F0FF" height="18"/>&nbsp; CURRENTLY LEARNING
 
-[![Rohith's github activity graph](https://github-readme-activity-graph.vercel.app/graph?username=Rohiths007&bg_color=1a1b27&color=00ffab&line=00ffab&point=ff6b6b&area=true&hide_border=true&theme=tokyo-night)](https://github.com/ashutosh00710/github-readme-activity-graph)
+<img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=00F0FF&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Machine%20Learning-0D1117?style=for-the-badge&logo=tensorflow&logoColor=00F0FF&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Statistics-0D1117?style=for-the-badge&logo=googlesheets&logoColor=00F0FF&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Data%20Visualization-0D1117?style=for-the-badge&logo=plotly&logoColor=00F0FF&labelColor=0D1117"/>
+<img src="https://img.shields.io/badge/Problem%20Solving-0D1117?style=for-the-badge&logo=leetcode&logoColor=00F0FF&labelColor=0D1117"/>
 
 </div>
 
----
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" alt="divider"/>
+
+<!-- ══════════════════ GOALS 2026 ══════════════════ -->
 
 <div align="center">
 
-## 🎖️ Achievements
-
-| 🏅 Achievement | 📋 Details |
-|:---:|:---:|
-| 📊 Real-World Data Analysis | Solved practical data analysis problems |
-| 🚀 End-to-End ML Projects | Built and deployed complete ML pipelines |
-| 🏠 House Price Prediction | Regression model using Python & Scikit-learn |
-| 🎓 Academic Standing | BE - CSE, CGPA 8.0 |
-| 📚 Continuous Learning | Actively growing in Data Science & ML |
+## <img src="https://img.shields.io/badge/-◆-0D1117?style=flat&color=00F0FF" height="18"/>&nbsp; GOALS 2026
 
 </div>
 
----
+| # | Objective | Status |
+|:-:|:---|:-:|
+| 01 | Become a professional **Data Scientist** | 🔵 In Progress |
+| 02 | Master **Machine Learning** end-to-end | 🔵 In Progress |
+| 03 | Solve **500+ LeetCode Problems** | 🔵 In Progress |
+| 04 | Build **20+ Real-World Projects** | 🔵 In Progress |
+| 05 | Contribute to **Open Source** | 🔵 In Progress |
+
+<img width="100%" src="https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.gif" alt="divider"/>
+
+<!-- ══════════════════ CONNECT ══════════════════ -->
 
 <div align="center">
 
-## 💬 Dev Quote of the Day
+## <img src="https://img.shields.io/badge/-◆-0D1117?style=flat&color=00F0FF" height="18"/>&nbsp; CONNECT WITH ME
 
-[![Readme Quotes](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight&border=true)](https://github.com/piyushsuthar/github-readme-quotes)
+<a href="https://github.com/ROHITHS007">
+  <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=00F0FF&labelColor=0D1117"/>
+</a>
+<a href="https://linkedin.com/in/rohith-ds">
+  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=00F0FF&labelColor=0D1117"/>
+</a>
+<a href="https://leetcode.com/ROHITHS007">
+  <img src="https://img.shields.io/badge/LeetCode-0D1117?style=for-the-badge&logo=leetcode&logoColor=00F0FF&labelColor=0D1117"/>
+</a>
 
 </div>
-
----
-
-<div align="center">
-
-## 🌐 Connect With Me
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rohith--ds-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/rohith-ds)
-[![GitHub](https://img.shields.io/badge/GitHub-Rohiths007-100000?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Rohiths007)
-[![LeetCode](https://img.shields.io/badge/LeetCode-Rohiths007-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/Rohiths007)
 
 <br/>
 
-> 📊 **Interests:** Data Science · Machine Learning · Statistics · Continuous Learning
-
-</div>
-
----
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:4e4376,50:2b5876,100:1f4037&height=140&section=footer&text=Thanks%20for%20Visiting!%20%F0%9F%99%8F&fontSize=28&fontColor=00ffab&fontAlignY=65&animation=fadeIn" />
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:00F0FF,35:6D28D9,70:1E3A8A,100:0D1117&height=160&section=footer"/>
 
 <div align="center">
-
-*⭐ If you find my work interesting, consider starring my repositories!*
-
+<i>Designed for impact. Built with data.</i>
 </div>
